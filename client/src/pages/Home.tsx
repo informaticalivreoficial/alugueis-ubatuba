@@ -269,7 +269,7 @@ export default function Home() {
 
       {/* Properties Section */}
       <section id="properties" className="py-10 md:py-10 bg-background">
-        <div className="container mx-auto px-4">
+        <div className="properties container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 font-playfair text-foreground">
               Nossos Imóveis
@@ -279,7 +279,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="property grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {properties.map((property) => (
               <div
                 key={property.id}
@@ -316,7 +316,7 @@ export default function Home() {
                     {property.location}
                   </div>
 
-                  <p className="text-sm text-muted-foreground mb-4">{property.description}</p>
+                  <p className="description text-sm text-muted-foreground mb-4">{property.description}</p>
 
                   {/* Features */}
                   <div className="grid grid-cols-3 gap-3 mb-4 py-3 border-y border-border">
